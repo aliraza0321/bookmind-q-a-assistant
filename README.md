@@ -3,7 +3,7 @@
 
 **BookMind is an AI study assistant for students.** Upload any text-based PDF (a textbook, lecture notes, a research paper), then ask questions, get chapter summaries, and practise with auto-marked quizzes. Answers come **only from your book**, with **page references**. If the answer is not in the book, BookMind says so instead of guessing.
 
-**🔗 Live demo:** coming soon
+**🔗 Live demo:** https://bookmind-q-a-assistant-ljd45d9szn6jyjdmj5fyee.streamlit.app/
 
 ## Why this project?
 
@@ -20,15 +20,6 @@ Students spend hours scanning a book page by page to find one concept, or readin
 | **Big books** | Streaming upload, page-by-page indexing with a progress bar, crash-safe index, configurable size and page limits |
 | **Chapter detection** | Uses the PDF bookmarks, falls back to heading detection, then to page blocks |
 
-## Screenshots
-
-| Ask with sources | Refusal |
-|---|---|
-| ![Ask](docs/screenshots/ask.png) | ![Refusal](docs/screenshots/refusal.png) |
-
-| Summary | Quiz result |
-|---|---|
-| ![Summary](docs/screenshots/summary.png) | ![Quiz](docs/screenshots/quiz.png) |
 
 ## How it works
 
