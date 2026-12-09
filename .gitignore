@@ -1,0 +1,23 @@
+﻿# secrets
+.env
+.streamlit/secrets.toml
+
+# environments
+venv/
+venv_test/
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# generated data
+chroma_db/
+uploads/
+models/
+
+# keep personal or copyrighted books out of GitHub (only the sample is allowed)
+data/*.pdf
+!data/sample.pdf
+
+*.log
